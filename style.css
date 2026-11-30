@@ -166,6 +166,13 @@
 .book-cover-title{display:block;font-family:Georgia,serif;font-size:24px}
 .book-cover-author{display:block;margin-top:6px;color:var(--gold2);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
 .book-links a{font-weight:700}
+.book-cover-image{padding:0;background:transparent;border-top:0}
+.book-cover-image img{width:100%;height:auto;border-top:4px solid var(--gold)}
+.book-subtitle{font-style:italic}
+.book-quote{margin:16px 0;padding:16px 18px;background:#fffdf4;border-left:4px solid var(--gold)}
+.book-quote p{margin:0;font-family:Georgia,serif;font-size:16px;color:var(--ink)}
+.book-quote cite{display:block;margin-top:8px;font-size:11px;font-style:normal;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+.book-status{font-weight:700}
 @media(max-width:700px){.learn-path-grid{grid-template-columns:1fr}}
 
 /* Archives + Search (Step 3): archive time-filter bar and site search */

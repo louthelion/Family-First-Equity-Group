@@ -115,29 +115,36 @@ every refreshed or new item must meet this same standard — full
 briefing, picture, name-only credit — so the standard survives the
 refresh, not just the launch. No other checklist step applies.
 
-## Books — the bookshop (news.html referral shelf)
+## Books — the bookshelf (learning-center.html)
 
-The bookshop sits on `news.html` below the news feed, structurally and
-visually separate from it, labelled as a separate shelf, not news.
-News items still carry no links; the bookshop's buy doors are the only
-doors on that page that will ever leave the site, and only for a book.
+The bookshelf sits on `learning-center.html` in its own section,
+structurally and visually separate from the lessons, labelled as a
+shelf, not news. It carries two shelves: **Books We Recommend**
+(third-party books and training) and **Books by Luders**.
 
-- **Book-card structure** — every book card carries the same slots: a
-  **cover slot**, a **title slot**, an **on-page summary slot** (a full
-  summary in our own words, read on the page), and a **price slot**,
-  plus **two buy doors** for Books by Luders: **"Buy here"** (sold on
-  Luders' own page) and **"Buy on Amazon"** (his Amazon KDP listing,
-  where he is the seller). Recommended books carry one buy referral
-  door each. Until a real link exists, every door stays a placeholder
-  (`#buy-books-by-luders`, `#buy-amazon-books-by-luders`,
-  `#buy-<slug>` for recommendations), clearly marked in an HTML
-  comment as awaiting the owner's sitting.
-- **No-invention rule** — no book title, cover, or price is published
-  until the owner supplies it. No book by Luders exists yet: the
-  My Books area ships as structure only, marked as his publishing
-  home with the first books in preparation, both doors inactive and
-  honestly labelled, and no price shown. Never fabricate a catalog,
-  a cover, or a price to fill the shelf.
+- **One book, one home (Luders' ruling, 2026-11-29 / 2026-11-30)** —
+  each of Luders' books lives ONLY on its own company's page. This
+  site's shelf carries Book 1, *Selling a House the Simple Way*
+  (Family First Equity Group). His other books live on their own
+  companies' pages and are never cross-listed here. Book 6
+  (*Healthy Living the Simple Way*) appears on no shelf anywhere.
+- **Written is enough to appear** — a book by Luders takes its place
+  on the shelf once it is WRITTEN, in its honest state: its real
+  cover, its real title and subtitle, a summary in our own words,
+  and one real quote from the book shown as the current quote. The
+  current quote rotates on a regular rhythm — swap in another
+  verbatim line from the manuscript; never invent a quote.
+- **No doors, no price, until published** — books are written, NOT
+  published, and no prices exist. The card states that plainly
+  ("written — not yet published") and tells readers in WORDS where
+  the book will be sold when it is published ("When published, this
+  book will be sold on Amazon — we will announce it here"). There is
+  NO buy link, NO buy button, and NO outbound door on a Books by
+  Luders card, and no price is shown. At publish time, update the
+  status line and the where-to-buy words to the real store facts.
+- **No-invention rule** — never fabricate a title, cover, summary,
+  quote, or price. A book appears only when the owner has written
+  it and supplied its real cover.
 - **Recommended books** — a recommended book must be a **real title
   by a real, named author**, listed with a summary written **in our
   own words** (never publisher copy) and a free-value note saying
