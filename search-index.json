@@ -1,5 +1,133 @@
 [
   {
+    "title": "Our First Book Is on Amazon",
+    "section": "blog",
+    "category": "Company News",
+    "date": "2026-12-24",
+    "summary": "Family First Equity Group announces its first book: Buying and Selling Your House the Simple Way by Luders Dossous, published December 23, 2026 and on sale at Amazon in Kindle ($9.99) and paperback ($19.99) — what the book holds, who it is for, and where to get it.",
+    "url": "blog-buying-and-selling-your-house-the-simple-way.html"
+  },
+  {
+    "title": "Selling a House With a Pool in Central Florida",
+    "section": "blog",
+    "category": "Seller Preparation",
+    "date": "2026-12-21",
+    "summary": "Selling a house with a pool in Central Florida, in plain terms: how to keep the pool safe and cared for while the house is for sale, what to gather about its equipment and service history, and how to describe its condition honestly to a buyer.",
+    "url": "blog-selling-a-house-with-a-pool.html"
+  },
+  {
+    "title": "Understanding an Appraisal When You Are the Seller",
+    "section": "blog",
+    "category": "Appraisals",
+    "date": "2026-12-21",
+    "summary": "Understanding an appraisal when you are the seller, in plain terms: what an appraiser is asked to do, how the appraisal visit works, and how a seller reads the result calmly, without treating it as a promise or a verdict.",
+    "url": "blog-understanding-an-appraisal-as-a-seller.html"
+  },
+  {
+    "title": "Keeping Your Closing Paperwork Organized After the Sale",
+    "section": "article",
+    "category": "Record Keeping",
+    "date": "2026-12-21",
+    "summary": "Keeping your closing paperwork organized after the sale, in plain terms: which documents a seller receives at closing, how to copy, label, and store them, and why families are glad the packet is complete when questions arrive later.",
+    "url": "article-keeping-closing-paperwork-after-the-sale.html"
+  },
+  {
+    "title": "How to Read Property Records and a Tax Notice as a Seller",
+    "section": "blog",
+    "category": "Property Records",
+    "date": "2026-12-14",
+    "summary": "How to read property records and a tax notice as a seller, in plain terms: what the county record shows about a property, how to read each part of a tax notice, and how to spot a mismatch and ask about it before a sale begins.",
+    "url": "blog-how-to-read-property-records-and-a-tax-notice.html"
+  },
+  {
+    "title": "Preparing for a Home Inspection When You Are the Seller",
+    "section": "blog",
+    "category": "Seller Preparation",
+    "date": "2026-12-14",
+    "summary": "Preparing for a home inspection when you are the seller, in plain terms: what an inspector is there to observe, how to make the house easy to inspect, and how to receive the findings calmly and honestly.",
+    "url": "blog-preparing-for-a-home-inspection-as-a-seller.html"
+  },
+  {
+    "title": "Understanding a Property Survey and Why It Matters at Sale",
+    "section": "article",
+    "category": "Property Surveys",
+    "date": "2026-12-14",
+    "summary": "Understanding a property survey and why it matters at sale, in plain terms: what a survey shows about boundaries and structures, how a seller reads one, and the questions it answers for a buyer and a title company.",
+    "url": "article-understanding-a-property-survey.html"
+  },
+  {
+    "title": "Preparing a House for Sale When You Live Out of State",
+    "section": "blog",
+    "category": "Remote Sellers",
+    "date": "2026-12-07",
+    "summary": "Preparing a house for sale when you live out of state, in plain terms: naming a local person you trust, gathering records from a distance, keeping the house cared for, and planning how signing will work before the sale begins.",
+    "url": "blog-preparing-a-house-for-sale-when-you-live-out-of-state.html"
+  },
+  {
+    "title": "What an Estate Cleanout Involves Before Selling a Family House",
+    "section": "blog",
+    "category": "Family Property",
+    "date": "2026-12-07",
+    "summary": "What an estate cleanout involves before selling a family house, in plain terms: sorting papers and belongings with care, deciding what family keeps and what leaves, and leaving the house ready for a buyer's review.",
+    "url": "blog-what-an-estate-cleanout-involves.html"
+  },
+  {
+    "title": "Keeping a House Protected During Storm Season While It Is for Sale",
+    "section": "article",
+    "category": "Storm Season Care",
+    "date": "2026-12-07",
+    "summary": "Keeping a house protected during storm season while it is for sale, in plain terms: preparing the roof, yard, and openings before a storm, checking the property after one passes, and keeping the records a buyer and an insurer can trust.",
+    "url": "article-keeping-a-house-protected-during-storm-season.html"
+  },
+  {
+    "title": "Selling a Vacant House: Security, Insurance, and Upkeep While It Sits Empty",
+    "section": "blog",
+    "category": "Vacant Property",
+    "date": "2026-11-30",
+    "summary": "Selling a vacant house, in plain terms: keeping an empty house secure and insured, watching for water and storm damage, and naming who visits and cares for it until it sells.",
+    "url": "blog-selling-a-vacant-house.html"
+  },
+  {
+    "title": "Selling a Condo vs. a House: Association Documents and Approvals",
+    "section": "blog",
+    "category": "Condo and House Sales",
+    "date": "2026-11-30",
+    "summary": "Selling a condo vs. a house, in plain terms: the association documents a condo buyer reviews, approvals and rules that can shape a closing, and the papers both kinds of sellers should gather early.",
+    "url": "blog-selling-a-condo-vs-a-house.html"
+  },
+  {
+    "title": "Questions to Ask a Title Company Before Closing",
+    "section": "article",
+    "category": "Title Questions",
+    "date": "2026-11-30",
+    "summary": "Questions to ask a title company before closing, in plain terms: what to ask about the title search, who must sign, how funds move, and which questions belong with an attorney instead.",
+    "url": "article-questions-to-ask-a-title-company-before-closing.html"
+  },
+  {
+    "title": "Selling a House When Several Family Members Co-Own It",
+    "section": "blog",
+    "category": "Family Property",
+    "date": "2026-11-23",
+    "summary": "Selling a house when several family members co-own it, in plain terms: reading the deed, agreeing in writing, caring for the house together, and questions for a Florida attorney.",
+    "url": "blog-selling-when-family-members-co-own.html"
+  },
+  {
+    "title": "What Happens at a Closing Appointment, Step by Step for Sellers",
+    "section": "blog",
+    "category": "Closing Basics",
+    "date": "2026-11-23",
+    "summary": "What happens at a closing appointment, step by step for sellers: who is in the room, which documents are signed, how funds and keys change hands, and what happens right after.",
+    "url": "blog-what-happens-at-a-closing-appointment.html"
+  },
+  {
+    "title": "Understanding a Seller's Disclosure in Florida",
+    "section": "article",
+    "category": "Seller Disclosure",
+    "date": "2026-11-23",
+    "summary": "Understanding a seller's disclosure in Florida, in plain terms: what the disclosure is for, what kinds of things it covers, how to prepare one honestly, and questions for a Florida attorney.",
+    "url": "article-understanding-a-sellers-disclosure-in-florida.html"
+  },
+  {
     "title": "Divorce and Selling the Family Home",
     "section": "blog",
     "category": "Family Property",
@@ -96,12 +224,12 @@
     "url": "article-what-a-title-company-does-at-closing.html"
   },
   {
-    "title": "Selling a House the Simple Way",
+    "title": "Buying and Selling Your House the Simple Way",
     "section": "book",
     "bookSection": "by-luders",
     "category": "Book — Luders Dossous",
     "date": "2026-11",
-    "summary": "Every honest way to sell a house — agent, investor cash sale, or fixing it up first — compared in plain words with the real costs, timelines, and risks of each, so a homeowner can choose with open eyes. Written, not yet published.",
+    "summary": "A Florida family's plain-words guide to buying a home and selling one well: every honest way to sell a house — agent, investor cash sale, or fixing it up first — compared with the real costs, timelines, and risks of each, so a homeowner can choose with open eyes. Published December 23, 2026 — on sale at Amazon, Kindle $9.99 and paperback $19.99.",
     "url": "learning-center.html#books"
   },
   {
