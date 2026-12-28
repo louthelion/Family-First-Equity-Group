@@ -215,3 +215,9 @@
 
 /* One Formula alignment (2026-11-20): above the 1180px shell width, the full-bleed header, footer and CTA bands pad their inner content onto the shell's text edge, so brand, content and footer edges line up top to bottom. At and below 1180px the original clamp padding is unchanged. */
 @media(min-width:1181px){.site-header{padding-left:calc((100% - 1180px)/2 + 28px);padding-right:calc((100% - 1180px)/2 + 28px)}.site-footer{padding-left:calc((100% - 1180px)/2 + 28px);padding-right:calc((100% - 1180px)/2 + 28px)}.cta-band{padding-left:calc((100% - 1180px)/2 + 28px);padding-right:calc((100% - 1180px)/2 + 28px)}}
+
+/* Audiobook section (Book 1, added with the audiobook sales package) */
+.audiobook-tracks{columns:2;column-gap:2.5rem;margin:1rem 0;padding-left:1.4rem}
+.audiobook-tracks li{break-inside:avoid;margin:.35rem 0}
+.audiobook-tracks li span{opacity:.75;white-space:nowrap}
+@media (max-width:700px){.audiobook-tracks{columns:1}}
